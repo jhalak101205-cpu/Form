@@ -5,17 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
+   
 </head>
 <body>
     <!-- //login form -->
+
+     <div class="box">
      <form action="/login" method="post">
+        <div class="username" id="content">
         <label for="username">Username:</label>
         <input type="text" id="username" name="username" required>
+        </div>
         <br>
+        <div class="password" id="content">
         <label for="password">Password:</label>
         <input type="password" id="password" name="password" required>
+        </div>
         <br>
-        <button type="submit">Login</button>
-        
+        <button type="submit" id="button">Login</button>
+    </div>
+    
+     <script src="script.js"></script>
 </body>
 </html>
